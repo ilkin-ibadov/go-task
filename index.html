@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GREEN-API</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="brand">GREEN API © 2025</header>
+
+    <main class="layout">
+      <section class="panel panel-controls">
+        <div class="field">
+          <label for="idInstance">idInstance</label>
+          <input type="text" id="idInstance" name="idInstance" autocomplete="off">
+        </div>
+
+        <div class="field">
+          <label for="apiTokenInstance">ApiTokenInstance</label>
+          <input type="text" id="apiTokenInstance" name="apiTokenInstance" autocomplete="off">
+        </div>
+
+        <div class="actions-row">
+          <button type="button" class="btn" data-method="getSettings">getSettings</button>
+          <button type="button" class="btn" data-method="getStateInstance">getStateInstance</button>
+        </div>
+
+        <div class="section">
+          <div class="field">
+            <input type="text" id="sendMessagePhone" value="77771234567" aria-label="Номер для sendMessage">
+          </div>
+          <div class="field">
+            <textarea id="sendMessageText" rows="3" aria-label="Текст сообщения">Hello World!</textarea>
+          </div>
+          <button type="button" class="btn" data-method="sendMessage">sendMessage</button>
+        </div>
+
+        <div class="section">
+          <div class="field">
+            <input type="text" id="sendFilePhone" value="77771234567" aria-label="Номер для sendFileByUrl">
+          </div>
+          <div class="field">
+            <input type="url" id="sendFileUrl" value="https://my.site.com/img/horse.png" aria-label="URL файла">
+          </div>
+          <button type="button" class="btn" data-method="sendFileByUrl">sendFileByUrl</button>
+        </div>
+      </section>
+
+      <section class="panel panel-response">
+        <label for="response">Ответ:</label>
+        <textarea id="response" readonly spellcheck="false" placeholder='{
+  "idMessage": "3EB0C7C7D037B7C7C03D"
+}'></textarea>
+      </section>
+    </main>
+
+    <footer class="brand brand-bottom">GREEN API © 2025</footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
